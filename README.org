@@ -2,6 +2,8 @@
 #+title: dagboek.el
 #+options: toc:nil num:nil
 
+[[./badges/emacs-lisp.svg]] [[./badges/license-gpl3+.svg]]
+
 /dagboek/ means diary in the Dutch language.
 
 ** Introduction
